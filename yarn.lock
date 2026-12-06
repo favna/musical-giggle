@@ -155,12 +155,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@sapphire/cron@npm:^1.2.1":
-  version: 1.2.1
-  resolution: "@sapphire/cron@npm:1.2.1"
+"@sapphire/cron@npm:^2.0.0":
+  version: 2.0.0
+  resolution: "@sapphire/cron@npm:2.0.0"
   dependencies:
-    "@sapphire/utilities": "npm:^3.18.1"
-  checksum: 10/805d087815d4851d8aab2d879835f4e8227b757cb7e1ab282f6f5ce011ee18291293fe269d99aadac89e92f69687ad5c5762e47a569dc5badf05aa523863978f
+    "@sapphire/utilities": "npm:^4.0.0"
+  checksum: 10/64b58df316c093502122e98a97d632d89005957bb4c91e42fec36552ad4fdfaeecf18aa9c6b09870d4fe8ab35e3361481dcb0dc32b9679ec161b8887b8ebd2bf
   languageName: node
   linkType: hard
 
@@ -203,10 +203,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@sapphire/duration@npm:^1.1.4, @sapphire/duration@npm:^1.2.0":
+"@sapphire/duration@npm:^1.2.0":
   version: 1.2.0
   resolution: "@sapphire/duration@npm:1.2.0"
   checksum: 10/70fdb4f699ff5ecdccb25ba72a5917956195e9d377dd2dc7affaa0ec1e1145d1f5c3f79e595ac0f6edcec2a78fdc14acc5fdc591b1559f17df69532eb428967b
+  languageName: node
+  linkType: hard
+
+"@sapphire/duration@npm:^2.0.0":
+  version: 2.0.0
+  resolution: "@sapphire/duration@npm:2.0.0"
+  checksum: 10/865271d59af7020bde12f97590ab892097d79ece0efe4fbc3a95d545568517dc6b0f3515a87ec26d2214f719fc0cccac42f568a9c351c24adedb2c8935ae8095
   languageName: node
   linkType: hard
 
@@ -352,22 +359,22 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@sapphire/time-utilities@npm:^1.7.14":
-  version: 1.7.14
-  resolution: "@sapphire/time-utilities@npm:1.7.14"
+"@sapphire/time-utilities@npm:^2.0.0":
+  version: 2.0.0
+  resolution: "@sapphire/time-utilities@npm:2.0.0"
   dependencies:
-    "@sapphire/cron": "npm:^1.2.1"
-    "@sapphire/duration": "npm:^1.1.4"
-    "@sapphire/timer-manager": "npm:^1.0.4"
-    "@sapphire/timestamp": "npm:^1.0.5"
-  checksum: 10/35e06c3a9768f9fe80a431008fd31615216f5f471247ab0917a32a6280d598d7a2d6a11d9bda775ba1020b0b45f6cad78ab10353e255f39fba1cac8a938287ec
+    "@sapphire/cron": "npm:^2.0.0"
+    "@sapphire/duration": "npm:^2.0.0"
+    "@sapphire/timer-manager": "npm:^2.0.0"
+    "@sapphire/timestamp": "npm:^2.0.0"
+  checksum: 10/2a92b89a701120203aaeba47071ab9a004b7ece528ddfe19eda333fd8f59da7dbeec7d2e68a7a1eb4afca4b0a7fc1c93a95c10c46cc1f0d4f5766615980724a0
   languageName: node
   linkType: hard
 
-"@sapphire/timer-manager@npm:^1.0.4":
-  version: 1.0.4
-  resolution: "@sapphire/timer-manager@npm:1.0.4"
-  checksum: 10/ca9e4c83a44caeda9df0e30d59112704db5d44f43e22d78022a1f60e99aa45a14868a21125673fb94c4da788251b51b04ac3476f6958f104da3f41ad5df066bd
+"@sapphire/timer-manager@npm:^2.0.0":
+  version: 2.0.0
+  resolution: "@sapphire/timer-manager@npm:2.0.0"
+  checksum: 10/f9ae125b1e423d9308aaef6586547c6a14c10e65392f18133001de9b5d26f0caf15e4424356ee70a0cdea4deef94303a42b55715009508297d2073fd44d4dbf1
   languageName: node
   linkType: hard
 
@@ -375,6 +382,13 @@ __metadata:
   version: 1.0.5
   resolution: "@sapphire/timestamp@npm:1.0.5"
   checksum: 10/ebd5216de2e2f63a481359c3f6beb76f6b07f855f07088ec0146d86d270d014a25661d337fa5abb9c4089345fc7f730c5e76cbad7154bce8208002e971d01ea0
+  languageName: node
+  linkType: hard
+
+"@sapphire/timestamp@npm:^2.0.0":
+  version: 2.0.0
+  resolution: "@sapphire/timestamp@npm:2.0.0"
+  checksum: 10/17a2b392acb2910f912799f767306cb70fcad4a7d5fb5316522fd8d6a28e6cf2564e0d413a4bda9d22c93e53ed1094ad8cacecb2d8f73913cee9edb727f1b9a0
   languageName: node
   linkType: hard
 
@@ -399,10 +413,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@sapphire/utilities@npm:^3.18.0, @sapphire/utilities@npm:^3.18.1, @sapphire/utilities@npm:^3.18.2, @sapphire/utilities@npm:^3.18.3":
+"@sapphire/utilities@npm:^3.18.0, @sapphire/utilities@npm:^3.18.2, @sapphire/utilities@npm:^3.18.3":
   version: 3.18.3
   resolution: "@sapphire/utilities@npm:3.18.3"
   checksum: 10/28dc02411965acb5dc8423c0d86326f04f988e837c1ab8f87389c86ca149fa5d847526d33ccc60330685bb1882494c234113c3c0767d703c4dbd6fbb16cef759
+  languageName: node
+  linkType: hard
+
+"@sapphire/utilities@npm:^4.0.0":
+  version: 4.0.0
+  resolution: "@sapphire/utilities@npm:4.0.0"
+  checksum: 10/07e958dfdd17c5b165eeef942a036f7d512dd991045ecb49d3072bfd11a0a5464caaa47c053b8353e8cc21729f8b1adb799b66d40d3fff1546c30fd5aabcec16
   languageName: node
   linkType: hard
 
@@ -1829,7 +1850,7 @@ __metadata:
     "@sapphire/plugin-logger": "npm:^4.1.0"
     "@sapphire/plugin-subcommands": "npm:^7.0.1"
     "@sapphire/prettier-config": "npm:^2.0.0"
-    "@sapphire/time-utilities": "npm:^1.7.14"
+    "@sapphire/time-utilities": "npm:^2.0.0"
     "@sapphire/ts-config": "npm:^5.0.3"
     "@sapphire/type": "npm:^2.6.0"
     "@sapphire/utilities": "npm:^3.18.3"
