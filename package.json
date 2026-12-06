@@ -6,7 +6,7 @@
   "license": "UNLICENSE",
   "type": "module",
   "dependencies": {
-    "@sapphire/decorators": "^6.2.0",
+    "@sapphire/decorators": "^7.0.0",
     "@sapphire/discord-utilities": "^3.5.0",
     "@sapphire/discord.js-utilities": "7.3.3",
     "@sapphire/fetch": "^3.0.5",
